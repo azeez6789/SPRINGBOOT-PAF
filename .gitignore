@@ -22,7 +22,10 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+<<<<<<< HEAD
 
 # Frontend dependencies and build artifacts
 frontend/node_modules/
 frontend/dist/
+=======
+>>>>>>> 4111fe60b24673cee1fca1bc3640896eaac08738

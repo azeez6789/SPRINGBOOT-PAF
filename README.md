@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IT3030 PAF 2026 - Smart Campus Operations Hub (Group 77)
 
 Spring Boot REST API + React web client for the IT3030 group coursework scenario.
@@ -194,3 +195,7 @@ A detailed endpoint table is maintained in [docs/api_endpoints.md](docs/api_endp
 ## AI Usage Disclosure
 
 AI-assisted coding tools were used during development for implementation support, debugging, and documentation drafting. Final code decisions, validation, and integration were performed by the team.
+=======
+# SPRINGBOOT-PAF
+this also regarding the spring boot
+>>>>>>> 4111fe60b24673cee1fca1bc3640896eaac08738
